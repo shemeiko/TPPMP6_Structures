@@ -1,4 +1,4 @@
-## TPPMP6. Collections
+## TPPMP6. Structures
 
 ### Task 1. Result
 ![Result1](Docs/1.png)
